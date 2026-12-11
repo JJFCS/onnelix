@@ -1,0 +1,23 @@
+
+[[language]]
+name = "c"
+indent = { tab-width = 8, unit = "\t" }
+
+[[language]]
+name = "go"
+indent = { tab-width = 8, unit = "\t" }
+
+[[language]]
+name = "lua"
+indent = { tab-width = 8, unit = "\t" }
+
+[[language]]
+name = "python"
+indent = { tab-width = 8, unit = "\t" }
+
+[[language]]
+name = "org"
+scope = "text.org"
+file-types = ["org"]
+indent = { tab-width = 8, unit = "\t" }
+
