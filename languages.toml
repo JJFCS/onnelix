@@ -21,3 +21,7 @@ scope = "text.org"
 file-types = ["org"]
 indent = { tab-width = 8, unit = "\t" }
 
+[[language]]
+name = "json"
+indent = { tab-width = 8, unit = "\t" }
+
